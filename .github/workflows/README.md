@@ -75,11 +75,11 @@ This directory contains GitHub Actions workflows for automating the deployment o
 
 ### Hugo Version
 
-Both workflows use Hugo v0.146.0 (extended). To change the version:
+Both workflows use Hugo v0.171.0 (extended). To change the version:
 
 ```yaml
 env:
-  HUGO_VERSION: 0.146.0  # Change this value
+  HUGO_VERSION: 0.171.0  # Change this value
 ```
 
 ### Base URL
