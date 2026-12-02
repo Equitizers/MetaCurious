@@ -16,7 +16,7 @@ defaults:
     shell: bash
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: ${{ github.event_name == 'pull_request' && format('{0}-pr-{1}', github.workflow, github.event.number) || github.workflow }}
   cancel-in-progress: true
 
 jobs:
