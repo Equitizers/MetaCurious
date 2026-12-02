@@ -31,7 +31,7 @@ To preview changes locally before pushing:
 
 ### Prerequisites
 
-- [Hugo v0.146.0 or higher](https://gohugo.io/installation/) (extended version required)
+- [Hugo v0.158.0 or higher](https://gohugo.io/installation/) (extended version required)
 
 ### Running Locally
 
